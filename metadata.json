@@ -1,0 +1,6 @@
+{
+  "name": "Blackwood Manor",
+  "description": "Survive a dark Victorian mansion while Jeff the Killer hunts you. Hide in wardrobes, conserve your flashlight battery, stun him with weapons, find the four escape items, and play solo or multiplayer with friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
